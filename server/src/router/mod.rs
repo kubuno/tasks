@@ -49,6 +49,8 @@ pub fn build(state: AppState) -> Router {
         // Attachments
         .route("/tasks/:id/attachments",    get(attachments::list).post(attachments::create))
         .route("/attachments/:id",          delete(attachments::delete))
+        // Demo mode (no-op otherwise): fictional sample tasks, behind the authentication.
+        .layer(middleware::from_fn_with_state(state.clone(), crate::services::demo::demo_guard))
         .layer(middleware::from_fn_with_state(state.clone(), require_auth))
         .with_state(state.clone());
 

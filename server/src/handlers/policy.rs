@@ -22,5 +22,6 @@ pub async fn instance_policy(
         "max_boards_per_user":  c.max_boards_per_user,
         "max_tasks_per_board":  c.max_tasks_per_board,
         "attachment_max_mb":    c.attachment_max_mb,
+        "demo":                 state.settings.demo_mode,
     })))
 }

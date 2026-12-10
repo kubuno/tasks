@@ -9,6 +9,10 @@ number at release time, and CI publishes that section as the GitHub Release note
 
 ## [Unreleased]
 
+### Added
+
+- **Demo mode** (`KUBUNO_DEMO_MODE=1`, set by the core on a public demo). A user with no task gets, on first access, a few fictional tasks spread over the default board. The module makes no outbound connection, so nothing is refused; `GET /instance-policy` reports `demo`.
+
 ## [0.1.10] - 2026-12-10
 
 ### Changed
