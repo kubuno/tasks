@@ -24,6 +24,9 @@ number at release time, and CI publishes that section as the GitHub Release note
   for the mobile apps. The `.kbpkg` is unchanged (same files, same contents); the build script, the CI
   workflows, the Makefile and the Visual Studio solution follow.
 
+### Fixed
+- `build_kbpkg.sh` no longer fails on Windows (Git Bash) with "Système non pris en charge : Windows_NT": the `OS` environment variable that Windows sets is now recognised (as are MINGW/MSYS/Cygwin `uname` values) and maps to the `windows` target.
+
 ## [0.1.9] - 2026-10-05
 
 ### Changed
